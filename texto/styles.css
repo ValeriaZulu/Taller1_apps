@@ -1,16 +1,47 @@
+body {
+    background: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: "Segoe UI", sans-serif;
+}
+
 .contenedor {
-    width: 400px;
-    margin: 50px auto;
-    font-family: Arial, sans-serif;
+    background: white;
+    padding: 25px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+label {
+    font-size: 14px;
+    color: #555;
 }
 
 input {
     width: 100%;
-    padding: 8px;
-    margin-top: 5px;
+    margin-top: 8px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
 }
 
-p {
-    margin-top: 10px;
-    font-weight: bold;
+input:focus {
+    border-color: #6c9cff;
+}
+
+.contador {
+    margin-top: 12px;
+    font-size: 23px;
+    color: #888;
+    text-align: right;
+}
+
+#contador {
+    font-weight: 600;
+    color: #6c9cff;
 }
