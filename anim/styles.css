@@ -33,7 +33,7 @@ body {
 
 #bici {
     bottom: -25px;
-    left: 350px;
+    left: -150px;
     z-index: 1;
 }
 
@@ -41,4 +41,8 @@ body {
     right: 80px;
     bottom: -4px;
     z-index: 2;
+}
+
+#nube {
+    width: 128px;
 }
