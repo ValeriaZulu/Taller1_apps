@@ -1,0 +1,16 @@
+.contenedor {
+    width: 400px;
+    margin: 50px auto;
+    font-family: Arial, sans-serif;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+p {
+    margin-top: 10px;
+    font-weight: bold;
+}

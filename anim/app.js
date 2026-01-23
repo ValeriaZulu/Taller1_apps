@@ -36,6 +36,7 @@ window.addEventListener("load", () => {
             duration: 10,
             repeat: -1,
             ease: "linear",
+            //Activar sonidos al iniciar y repetir la animación
             onStart: () => {
                 sonidoBici.play();
                 sonidoCampana.play();
@@ -66,7 +67,7 @@ window.addEventListener("load", () => {
     //Animación para el árbol
     gsap.to("#arbol", {
         rotation: 4,
-        transformOrigin: "50% 100%", // desde la raíz
+        transformOrigin: "50% 100%",
         duration: 2,
         yoyo: true,
         repeat: -1,
