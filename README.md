@@ -14,7 +14,7 @@
 
 #### Flexbox Froggy
 
-**Tip:** Antes de resolver el ejercicio y escribir el código, identifica hacia dónde deben moverse las ranas. Primero piensa en la dirección (horizontal o vertical) y luego elige la propiedad de flexbox correcta (`justify-content` o `align-items`). Esto hará más fácil encontrar la solución. 
+- Tip: Antes de resolver el ejercicio y escribir el código, identifica hacia dónde deben moverse las ranas. Primero piensa en la dirección (horizontal o vertical) y luego elige la propiedad de flexbox correcta (`justify-content` o `align-items`). Esto hará más fácil encontrar la solución. 
 
 
 #### Grid Garden
