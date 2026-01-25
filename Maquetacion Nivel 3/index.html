@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stardew Valley - Nintendo Switch - Nintendo Official Site</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- SVG Symbols (reutilizables) -->
+    <svg style="display:none">
+        <symbol id="icon-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+        </symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+        </symbol>
+        <symbol id="icon-layers" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="15 18 9 12 15 6"/>
+        </symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="9 18 15 12 9 6"/>
+        </symbol>
+    </svg>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-left">
+                <div class="nintendo-logo">Nintendo</div>
+                <nav class="header-nav">
+                    <a href="#" class="nav-link" data-menu="explore">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="12" r="2"/>
+                            <circle cx="12" cy="5" r="2"/>
+                            <circle cx="12" cy="19" r="2"/>
+                            <circle cx="5" cy="12" r="2"/>
+                            <circle cx="19" cy="12" r="2"/>
+                        </svg>
+                        Explore
+                    </a>
+                    <a href="#" class="nav-link" data-menu="shop">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                        Shop
+                    </a>
+                    <a href="#" class="nav-link" data-menu="support">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/>
+                        </svg>
+                        Support
+                    </a>
+                </nav>
+            </div>
+
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"/>
+                        <path d="M21 21l-4.35-4.35"/>
+                    </svg>
+                </button>
+                <button class="icon-btn" aria-label="Wishlist">
+                    <svg width="20" height="20"><use href="#icon-heart"/></svg>
+                </button>
+                <button class="icon-btn" aria-label="Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"/>
+                        <circle cx="20" cy="21" r="1"/>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                    </svg>
+                </button>
+                <button class="btn-login">Log in / Sign up</button>
+                <button class="icon-btn" aria-label="Region">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30'%3E%3Crect width='60' height='30' fill='%23b22234'/%3E%3Cpath d='M0 0h60v2.3H0zm0 4.6h60v2.3H0zm0 4.6h60v2.3H0zm0 4.6h60v2.3H0zm0 4.6h60v2.3H0zm0 4.6h60v2.3H0zm0 4.6h60V30H0z' fill='%23fff'/%3E%3Crect width='24' height='16.2' fill='%233c3b6e'/%3E%3C/svg%3E" alt="US" width="24">
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MEGA MENUS -->
+    <!-- Explore Menu -->
+    <div class="mega-menu" id="exploreMenu">
+        <div class="mega-menu-container">
+            <!-- Hero Section -->
+            <div class="mega-menu-hero">
+                <div class="hero-card">
+                    <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=400&h=300&fit=crop" alt="Nintendo Switch 2">
+                    <h3>Nintendo Switch 2</h3>
+                </div>
+                <div class="hero-card">
+                    <img src="https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=400&h=300&fit=crop" alt="Nintendo Switch">
+                    <h3>Nintendo Switch</h3>
+                </div>
+                <div class="hero-card">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&h=300&fit=crop" alt="Games">
+                    <h3>Games</h3>
+                </div>
+                <div class="hero-card">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop" alt="Nintendo Switch Online">
+                    <div class="online-badge">ONLINE</div>
+                    <h3>Nintendo Switch Online</h3>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="mega-menu-actions">
+                <a href="#" class="action-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9.5a2.5 2.5 0 00-2.5-2.5H14"/>
+                    </svg>
+                    <span class="star-icon">★</span>
+                    News and events
+                </a>
+                <a href="#" class="action-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/>
+                    </svg>
+                    <span class="star-icon">★</span>
+                    Play Nintendo
+                </a>
+                <a href="#" class="action-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M5.121 17.804A13.937 13.937 0 0112 16c2.5 0 4.847.655 6.879 1.804M15 10a3 3 0 11-6 0 3 3 0 016 0zm6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    <span class="switch-icon">⊙</span>
+                    My Nintendo
+                </a>
+                <a href="#" class="action-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                    </svg>
+                    <span class="phone-icon">📱</span>
+                    Apps
+                </a>
+            </div>
+
+            <!-- Characters Section -->
+            <div class="mega-menu-characters">
+                <h4>Meet the characters:</h4>
+                <div class="characters-list">
+                    <a href="#" class="character-item">
+                        <img src="https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?w=80&h=80&fit=crop&q=80" alt="Super Mario">
+                        Super Mario
+                    </a>
+                    <a href="#" class="character-item">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=80&h=80&fit=crop&q=80" alt="The Legend of Zelda">
+                        The Legend of Zelda
+                    </a>
+                    <a href="#" class="character-item">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=80&h=80&fit=crop&q=80" alt="Splatoon">
+                        Splatoon
+                    </a>
+                    <a href="#" class="character-item">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=80&h=80&fit=crop&q=80" alt="Kirby">
+                        Kirby
+                    </a>
+                    <a href="#" class="character-item">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=80&h=80&fit=crop&q=80" alt="Pikmin">
+                        Pikmin
+                    </a>
+                    <a href="#" class="character-item">
+                        <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=80&h=80&fit=crop&q=80" alt="Animal Crossing">
+                        Animal Crossing
+                    </a>
+                    <a href="#" class="character-item">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=80&h=80&fit=crop&q=80" alt="Metroid">
+                        Metroid
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shop Menu -->
+    <div class="mega-menu" id="shopMenu">
+        <div class="mega-menu-container">
+            <div class="shop-menu-layout">
+                <!-- Left Side - My Nintendo Store -->
+                <div class="shop-featured">
+                    <div class="nintendo-store-card">
+                        <svg class="cloud-icon" width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M3 15h18v2H3v-2zm0-4h18v2H3v-2zm0-4h18v2H3V7z"/>
+                        </svg>
+                        <h3>My Nintendo Store</h3>
+                        <a href="#" class="shop-all-link">Shop all</a>
+                    </div>
+                </div>
+
+                <!-- Right Side - Categories Grid -->
+                <div class="shop-categories">
+                    <a href="#" class="shop-category">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                        <span class="plus-icon">+</span>
+                        <span>Games</span>
+                    </a>
+                    <a href="#" class="shop-category">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 14l9-5-9-5-9 5 9 5z"/>
+                            <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+                        </svg>
+                        <span class="gamepad-icon">🎮</span>
+                        <span>Hardware</span>
+                    </a>
+                    <a href="#" class="shop-category">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
+                        </svg>
+                        <span class="shirt-icon">👕</span>
+                        <span>Merchandise</span>
+                    </a>
+                    <a href="#" class="shop-category">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"/>
+                        </svg>
+                        <span class="tag-icon">🏷️</span>
+                        <span>Sales and deals</span>
+                    </a>
+                    <a href="#" class="shop-category">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/>
+                        </svg>
+                        <span class="star-icon">★</span>
+                        <span>Exclusives</span>
+                    </a>
+                    <a href="#" class="shop-category">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="smile-icon">😊</span>
+                        <span>Characters</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Support Menu -->
+    <div class="mega-menu" id="supportMenu">
+        <div class="mega-menu-container">
+            <div class="support-menu-layout">
+                <!-- Left Side - Support Home -->
+                <div class="support-featured">
+                    <div class="support-home-card">
+                        <h3>Support Home</h3>
+                    </div>
+                </div>
+
+                <!-- Right Side - Support Options Grid -->
+                <div class="support-options">
+                    <a href="#" class="support-option">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                            <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                        <span class="gear-icon">⚙️</span>
+                        <span>My Support Dashboard</span>
+                    </a>
+                    <a href="#" class="support-option">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                        <span class="people-icon">👥</span>
+                        <span>Accounts & Purchases</span>
+                    </a>
+                    <a href="#" class="support-option">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+                        </svg>
+                        <span class="switch2-badge">⊡2</span>
+                        <span>Nintendo Switch 2</span>
+                    </a>
+                    <a href="#" class="support-option">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+                        </svg>
+                        <span class="switch-badge">⊡</span>
+                        <span>Nintendo Switch</span>
+                    </a>
+                    <a href="#" class="support-option">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+                        </svg>
+                        <span class="online-badge">ONLINE</span>
+                        <span>Nintendo Switch Online</span>
+                    </a>
+                    <a href="#" class="support-option">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                        </svg>
+                        <span class="apps-icon">📱</span>
+                        <span>Apps & Other Products</span>
+                    </a>
+                    <a href="#" class="support-option">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                            <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                        <span class="wrench-icon">🔧</span>
+                        <span>Repair</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BANNER INFORMATIVO -->
+    <div class="info-banner">
+        <div class="info-banner-content">
+            <span class="info-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M1 3h15v13H1zM16 8h5l3 3v5h-8V8z"/>
+                    <circle cx="5.5" cy="18.5" r="2.5"/>
+                    <circle cx="18.5" cy="18.5" r="2.5"/>
+                </svg>
+                <span>Free shipping on orders $50 or more. <strong>Restrictions apply</strong>.</span>
+            </span>
+            <span class="info-divider"></span>
+            <span class="info-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M12 6v6l4 2"/>
+                </svg>
+                <span>Redeem your <strong>My Nintendo Platinum Points</strong> for <span class="underline-link">fun rewards</span></span>
+            </span>
+        </div>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content">
+        <div class="container">
+            <!-- BREADCRUMBS -->
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="#">Store</a>
+                <span class="separator">›</span>
+                <a href="#">Games</a>
+                <span class="separator">›</span>
+                <span>Stardew Valley</span>
+            </nav>
+
+            <!-- PRODUCTO -->
+            <div class="product-layout">
+                <!-- GALERÍA -->
+                <div class="product-gallery">
+                    <div class="main-image-container">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&h=600&fit=crop" alt="Stardew Valley" class="main-image" id="mainImage">
+                    </div>
+                    <div class="thumbnails-container">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=120&h=90&fit=crop" alt="Screenshot 1" class="thumbnail active" data-full="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&h=600&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=120&h=90&fit=crop" alt="Screenshot 2" class="thumbnail" data-full="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=800&h=600&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=120&h=90&fit=crop" alt="Screenshot 3" class="thumbnail" data-full="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&h=600&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=120&h=90&fit=crop" alt="Screenshot 4" class="thumbnail" data-full="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=800&h=600&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=120&h=90&fit=crop" alt="Screenshot 5" class="thumbnail" data-full="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&h=600&fit=crop">
+                    </div>
+                </div>
+
+                <!-- INFO -->
+                <div class="product-info">
+                    <h1 class="product-title">Stardew Valley</h1>
+
+                    <div class="version-section">
+                        <h3 class="section-label">Select a version</h3>
+                        <div class="version-options">
+                            <label class="version-option">
+                                <input type="radio" name="version" value="switch2">
+                                <span class="radio-check"></span>
+                                <span class="version-name">Nintendo Switch 2</span>
+                            </label>
+                            <label class="version-option checked">
+                                <input type="radio" name="version" value="switch" checked>
+                                <span class="radio-check"></span>
+                                <span class="version-name">Nintendo Switch</span>
+                            </label>
+                            <label class="version-option">
+                                <input type="radio" name="version" value="upgrade">
+                                <span class="radio-check"></span>
+                                <span class="version-name">Upgrade Pack</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <a href="#" class="upgrade-link">What's an upgrade pack?</a>
+
+                    <div class="edition-row">
+                        <span class="edition-label">Edition</span>
+                        <span class="edition-value">Digital</span>
+                    </div>
+
+                    <div class="price-row">
+                        <span class="price" id="price">$14.99</span>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <button class="btn-download" id="downloadBtn">
+                        <svg width="20" height="20"><use href="#icon-download"/></svg>
+                        Direct download
+                    </button>
+
+                    <p class="download-notice">This item will be sent to your system automatically after purchase.</p>
+
+                    <div class="esrb-info">
+                        <div class="esrb-rating">
+                            <div class="esrb-badge">E10+</div>
+                            <div class="esrb-content">
+                                <p class="esrb-descriptors">Fantasy Violence, Mild Blood, Mild Language, Simulated Gambling, Use of Alcohol, Use of Tobacco</p>
+                                <p class="esrb-notice">Users Interact</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="compatibility-info">
+                        <svg width="20" height="20"><use href="#icon-check"/></svg>
+                        <div class="compatibility-text">
+                            <strong>Nintendo Switch 2 Compatibility Information</strong>
+                            <p>Supported - Game behavior is consistent with Nintendo Switch.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BARRA STICKY -->
+            <div class="sticky-bar" id="stickyBar">
+                <div class="sticky-content">
+                    <span class="sticky-title">Stardew Valley</span>
+                    <div class="sticky-actions">
+                        <span class="sticky-edition">Digital</span>
+                        <span class="sticky-price">$14.99</span>
+                        <button class="btn-download-sticky">
+                            <svg width="18" height="18"><use href="#icon-download"/></svg>
+                            Direct download
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DESCRIPCIÓN -->
+            <section class="description-section">
+                <div class="description-layout">
+                    <div class="description-text">
+                        <h2 class="description-title">You're moving to the valley...</h2>
+                        <div class="description-content" id="descContent">
+                            <p>You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home? It won't be easy. Ever since Joja Corporation came to town, the old ways of life have all but disappeared. The community center, once the town's most vibrant hub of activity, now lies in shambles. But the valley seems full of opportunity. With a little dedication, you might just be the one to restore Stardew Valley to greatness!</p>
+                            <p class="ellipsis">...</p>
+                        </div>
+                        <div class="description-expanded" id="expandedContent" style="display:none;">
+                            <p>Now with Multiplayer! Invite 1-3 players to join you in the valley!</p>
+                        </div>
+                        <button class="btn-read-more" id="readMoreBtn">
+                            <span class="plus-icon">+</span>
+                            Read more
+                        </button>
+                        <p class="software-notice">Software description provided by the publisher.</p>
+                        <button class="btn-explore">Explore this game's official website</button>
+                    </div>
+                    <div class="description-image">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500&h=400&fit=crop" alt="Game feature">
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAGS -->
+            <section class="tags-section">
+                <h2 class="section-heading">Related tags</h2>
+                <div class="tags-grid">
+                    <a href="#" class="tag">Action</a>
+                    <a href="#" class="tag">Simulation</a>
+                    <a href="#" class="tag">Character customization</a>
+                    <a href="#" class="tag">Choose your own path</a>
+                    <a href="#" class="tag">Pixel art</a>
+                    <a href="#" class="tag">Romance</a>
+                    <a href="#" class="tag">Meet up & play together</a>
+                    <a href="#" class="tag">Online co-op</a>
+                    <a href="#" class="tag">Play together on multiple consoles</a>
+                    <a href="#" class="tag">Play together on one console</a>
+                </div>
+            </section>
+
+            <!-- ABOUT THIS ITEM -->
+            <section class="about-section">
+                <h2 class="section-heading">About this item</h2>
+                <div class="about-grid">
+                    <div class="about-row">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M4 4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2H4z"/>
+                            </svg>
+                        </div>
+                        <div class="about-content">
+                            <h3 class="about-label">Game file size</h3>
+                            <p class="about-value">Nintendo Switch: 1.6 GB &nbsp;&nbsp;&nbsp; Nintendo Switch 2: 2.3 GB</p>
+                        </div>
+                    </div>
+
+                    <div class="about-row">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <div class="about-content">
+                            <h3 class="about-label">Supported play modes</h3>
+                            <div class="play-modes">
+                                <div class="play-mode-item">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 1.99-.9 1.99-2L23 5c0-1.1-.9-2-2-2z"/>
+                                    </svg>
+                                    <span>TV mode</span>
+                                </div>
+                                <div class="play-mode-item">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <rect x="3" y="5" width="18" height="12" rx="2"/>
+                                        <path d="M7 19h10"/>
+                                    </svg>
+                                    <span>Tabletop mode</span>
+                                </div>
+                                <div class="play-mode-item">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <rect x="5" y="2" width="14" height="20" rx="2"/>
+                                        <circle cx="12" cy="18" r="1"/>
+                                    </svg>
+                                    <span>Handheld mode</span>
+                                </div>
+                            </div>
+                            <p class="about-note">Software compatibility and play experience may differ on Nintendo Switch Lite. Additional accessories may be required (sold separately). See support for details.</p>
+                        </div>
+                    </div>
+
+                    <div class="about-row">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M12.5 7a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM20 8v6M23 11h-6"/>
+                            </svg>
+                        </div>
+                        <div class="about-content">
+                            <h3 class="about-label">Nintendo Account family-group lending</h3>
+                            <p class="about-value">Supported</p>
+                        </div>
+                    </div>
+
+                    <div class="about-row">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <div class="about-content">
+                            <h3 class="about-label">Genre</h3>
+                            <div class="about-links">
+                                <a href="#" class="about-link">Action</a>
+                                <a href="#" class="about-link">Simulation</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-row">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="#e60012">
+                                <rect x="2" y="2" width="20" height="20" rx="3" fill="#e60012"/>
+                                <text x="12" y="16" text-anchor="middle" fill="white" font-size="10" font-weight="bold">N</text>
+                            </svg>
+                        </div>
+                        <div class="about-content">
+                            <h3 class="about-label">Nintendo Switch Online</h3>
+                            <div class="about-links">
+                                <a href="#" class="about-link">Online Play</a>
+                                <a href="#" class="about-link">Save Data Cloud</a>
+                            </div>
+                            <p class="about-note">Play online, access classic NES™ and Super NES™ games, and more with a Nintendo Switch Online membership. <a href="#" class="about-link">Learn more</a></p>
+                        </div>
+                    </div>
+
+                    <div class="about-row">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 12l10 5 10-5"/>
+                                <path d="M2 17l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <div class="about-content">
+                            <h3 class="about-label">System</h3>
+                            <a href="#" class="about-link">Nintendo Switch</a>
+                        </div>
+                    </div>
+
+                    <div class="about-row">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+                            </svg>
+                        </div>
+                        <div class="about-content">
+                            <h3 class="about-label">Publisher</h3>
+                            <a href="#" class="about-link">ConcernedApe</a>
+                        </div>
+                    </div>
+
+                    <div class="about-row">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/>
+                            </svg>
+                        </div>
+                        <div class="about-content">
+                            <h3 class="about-label">Developer</h3>
+                            <a href="#" class="about-link">ConcernedApe</a>
+                        </div>
+                    </div>
+
+                    <div class="about-row">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+                            </svg>
+                        </div>
+                        <div class="about-content">
+                            <h3 class="about-label">Supported languages</h3>
+                            <p class="about-value">Japanese, French, German, Italian, Spanish, Korean, Portuguese, Russian, Simplified Chinese, Latin American Spanish, Traditional Chinese, American English</p>
+                        </div>
+                    </div>
+
+                    <div class="about-row">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/>
+                            </svg>
+                        </div>
+                        <div class="about-content">
+                            <h3 class="about-label">Release date</h3>
+                            <p class="about-value">October 5, 2017</p>
+                        </div>
+                    </div>
+
+                    <div class="about-row">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <div class="about-content">
+                            <h3 class="about-label">ESRB rating</h3>
+                            <div class="esrb-info-about">
+                                <div class="esrb-badge-about">E10+</div>
+                                <div class="esrb-details">
+                                    <p class="about-value">Fantasy Violence, Mild Blood, Mild Language, Simulated Gambling, Use of Alcohol, Use of Tobacco</p>
+                                    <p class="about-value">Users Interact</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MORE LIKE THIS -->
+            <section class="more-like-section">
+                <h2 class="section-heading">More like this</h2>
+                <div class="games-carousel">
+                    <button class="carousel-arrow-btn prev" id="carouselPrevBtn" aria-label="Previous games">
+                        <svg width="24" height="24"><use href="#icon-arrow-left"/></svg>
+                    </button>
+
+                    <div class="games-grid" id="gamesGrid">
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&h=300&fit=crop" alt="Potion Permit">
+                            </div>
+                            <div class="game-info">
+                                <h3 class="game-title">Potion Permit</h3>
+                                <p class="game-date">9/22/22</p>
+                                <div class="game-footer">
+                                    <span class="game-price">$19.99</span>
+                                    <button class="game-wishlist" aria-label="Add to wishlist">
+                                        <svg width="20" height="20"><use href="#icon-heart"/></svg>
+                                    </button>
+                                </div>
+                                <div class="game-category">
+                                    <svg width="16" height="16"><use href="#icon-layers"/></svg>
+                                    <span>Games</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=400&h=300&fit=crop" alt="My Time at Portia">
+                            </div>
+                            <div class="game-info">
+                                <h3 class="game-title">My Time at Portia</h3>
+                                <p class="game-date">4/16/19</p>
+                                <div class="game-footer">
+                                    <span class="game-price">$29.99</span>
+                                    <button class="game-wishlist" aria-label="Add to wishlist">
+                                        <svg width="20" height="20"><use href="#icon-heart"/></svg>
+                                    </button>
+                                </div>
+                                <div class="game-category">
+                                    <svg width="16" height="16"><use href="#icon-layers"/></svg>
+                                    <span>Games</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop" alt="Bear and Breakfast">
+                            </div>
+                            <div class="game-info">
+                                <h3 class="game-title">Bear and Breakfast</h3>
+                                <p class="game-date">9/15/22</p>
+                                <div class="game-footer">
+                                    <span class="game-price">$19.99</span>
+                                    <button class="game-wishlist" aria-label="Add to wishlist">
+                                        <svg width="20" height="20"><use href="#icon-heart"/></svg>
+                                    </button>
+                                </div>
+                                <div class="game-category">
+                                    <svg width="16" height="16"><use href="#icon-layers"/></svg>
+                                    <span>Games</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=400&h=300&fit=crop" alt="Ooblets">
+                            </div>
+                            <div class="game-info">
+                                <h3 class="game-title">Ooblets</h3>
+                                <p class="game-date">9/1/22</p>
+                                <div class="game-footer">
+                                    <span class="game-price">$29.99</span>
+                                    <button class="game-wishlist" aria-label="Add to wishlist">
+                                        <svg width="20" height="20"><use href="#icon-heart"/></svg>
+                                    </button>
+                                </div>
+                                <div class="game-category">
+                                    <svg width="16" height="16"><use href="#icon-layers"/></svg>
+                                    <span>Games</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-arrow-btn next" id="carouselNextBtn" aria-label="Next games">
+                        <svg width="24" height="24"><use href="#icon-arrow-right"/></svg>
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-logo">
+            <div class="nintendo-logo-footer">Nintendo</div>
+        </div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>About Nintendo</h4>
+                    <ul>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Corporate Social Responsibility</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">Games</a></li>
+                        <li><a href="#">Hardware</a></li>
+                        <li><a href="#">Merchandise</a></li>
+                        <li><a href="#">Sales and deals</a></li>
+                        <li><a href="#">Exclusives</a></li>
+                        <li><a href="#">Nintendo Switch Online</a></li>
+                        <li><a href="#">Nintendo Store US</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Orders</h4>
+                    <ul>
+                        <li><a href="#">Order details</a></li>
+                        <li><a href="#">Shipping info</a></li>
+                        <li><a href="#">Refunds and returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Nintendo Switch 2</a></li>
+                        <li><a href="#">Nintendo Switch</a></li>
+                        <li><a href="#">Nintendo Account</a></li>
+                        <li><a href="#">Apps and other products</a></li>
+                        <li><a href="#">Other systems</a></li>
+                        <li><a href="#">Repairs</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Parents</h4>
+                    <ul>
+                        <li><a href="#">Info for parents</a></li>
+                        <li><a href="#">Parental controls</a></li>
+                    </ul>
+                    <h4 class="mt">Community guidelines</h4>
+                    <ul>
+                        <li><a href="#">Community guidelines</a></li>
+                        <li><a href="#">Online safety</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Privacy</h4>
+                    <ul>
+                        <li><a href="#">Privacy policy</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                    <h4 class="mt">Documents and policies</h4>
+                    <ul>
+                        <li><a href="#">Health and safety</a></li>
+                        <li><a href="#">Wireless regulatory info</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Facebook">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
+                    </svg>
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                </a>
+                <a href="#" aria-label="Twitter">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                    </svg>
+                </a>
+                <a href="#" aria-label="YouTube">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+        <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="Previous">
+            <svg width="32" height="32"><use href="#icon-arrow-left"/></svg>
+        </button>
+        <img src="" alt="Enlarged view" id="lightboxImg">
+        <button class="lightbox-arrow lightbox-next" id="lightboxNext">
+            <svg width="32" height="32"><use href="#icon-arrow-right"/></svg>
+        </button>
+        <div class="lightbox-counter" id="lightboxCounter">1 / 5</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
