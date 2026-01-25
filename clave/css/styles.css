@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    display: grid;
+    justify-content: center;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(39, 101, 85);
+}
+
+#teclado {
+    border: 2px solid grey;
+    width: 200px;
+    height: 270px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.teclado {
+    margin-top: 20px;
+}
+
+.clave {
+    border: 2px solid grey;
+    width: 202px;
+    height: 40px;
+    padding-left: 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+.tecla {
+    width: 60px;
+    height: 60px;
+    background: rgb(95, 143, 130);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 5px;
+}
+
+.borrar {
+    width: 125px;
+}
+
+.caja_clave {
+    width: 200px;
+    margin: 10px 30px 30px 30px;
+}
+
+.titulo {
+    margin-bottom: 10px;
+
+}
+
+input {
+    font-size: 15px;
+    border-radius: 20;
+}
