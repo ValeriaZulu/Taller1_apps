@@ -13,7 +13,7 @@
 - Tip: Antes de resolver el ejercicio y escribir el selector, es importante identificar qué etiquetas son padres, hijas o hermanas. Al entender la estructura del html, será más fácil entender cómo resolverlo.
 
 #### Flexbox Froggy
-- 
+- Tip: Antes de resolver el ejercicio y escribir el código, identifica hacia dónde deben moverse las ranas. Primero piensa en la dirección (horizontal o vertical) y luego elige la propiedad de flexbox correcta (`justify-content` o `align-items`). Esto hará más fácil encontrar la solución.
 
 #### Grid Garden
 - 
