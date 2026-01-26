@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Reto Menu</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Menú de navegación -->
+    <nav class="menu-navegacion">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#clave">Clave</a></li>
+            <li><a href="#contador">Anim</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="seccion">
+        <h1>Reto Menu</h1>
+        <p>Para mostrar la navegación con scroll hacia una subsección de la misma pagina juntamos <br> en diferentes
+            secciones
+            algunos de los retos propuestos.</p>
+    </section>
+
+    <!-- Sección Clave -->
+    <section id="clave" class="seccion">
+        <h2>Ingresa tu Clave</h2>
+        <section class="caja_clave">
+            <div class="titulo">
+                <input type="text" placeholder="Tu Clave" class="clave">
+            </div>
+
+            <div class="teclado">
+                <section id="teclado">
+                    <input type="button" class="tecla">
+                    <input type="button" class="tecla">
+                    <input type="button" class="tecla">
+                    <input type="button" class="tecla">
+                    <input type="button" class="tecla">
+                    <input type="button" class="tecla">
+                    <input type="button" class="tecla">
+                    <input type="button" class="tecla">
+                    <input type="button" class="tecla">
+                    <input type="button" class="tecla">
+                    <input type="button" value="Borrar" class="tecla borrar">
+                </section>
+            </div>
+        </section>
+    </section>
+
+    <!-- Sección Contador -->
+    <section id="contador" class="seccion">
+        <div class="contenedor">
+            <h1>Contador de caracteres</h1>
+            <label for="texto">Escribe algo:</label><br>
+            <input type="text" id="texto" placeholder="Escribe tu texto aquí...">
+            <div class="contador">
+                Caracteres: <span id="contador">0</span>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
